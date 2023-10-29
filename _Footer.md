@@ -1,5 +1,5 @@
 لینک سایت
 
-hooray
+[hooray](https://github.com/vpirn/site/wiki)
 
-کلیک کنید
+# کلیک کنید
