@@ -16,3 +16,4 @@
 https://github.com/vpirn/site/wiki
 
  ⤴  ⤴  ⤴  ⤴
+</b></div>
